@@ -4,6 +4,15 @@ A machine learning web application that classifies user-provided text as **Posit
 
 ---
 
+# Sentiment Analysis using Machine Learning
+
+A machine learning web application that predicts whether a sentence expresses **positive** or **negative** sentiment.
+
+🌐 Live Demo:
+https://sentiment-frontend-two.vercel.app
+
+---
+
 ## Features
 
 - Predicts sentiment for custom user input
